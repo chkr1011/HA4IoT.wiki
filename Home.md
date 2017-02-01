@@ -27,6 +27,8 @@ After deployment of the web app it can be opened with the URL _http://[pi-addres
 
 The controller has no UI when it runs on the Raspberry Pi. It is a headless application. It is also possible to setup Windows 10 to run in headless mode to free up resources but this is not mandatory.
 
+# App
+
 # Original documentation
 The original but outdated documentation with pictures etc. is here: 
 [https://www.hackster.io/cyborg-titanium-14/ck-homeautomation ](https://www.hackster.io/cyborg-titanium-14/ck-homeautomation )
