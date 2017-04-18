@@ -30,20 +30,6 @@ The controller has no UI when it runs on the Raspberry Pi. It is a headless appl
 # App
 TBD 
 
-# I2C Bus (draft)
-* The I2C bus is not designed for long cables.
-* As per official datasheet use twisted pair cables for SDA+GND and SCL+GND.
-* Use a cable with shielding (connected with PE).
-* Add an I2C level shifter directly after the Pi and shift level to 5V.
-* Add a level shifter in the middle of the bus to create segments (if required and lots of devices are used).
-* Add 10k pull-up (to 5V) at the end (after last device which is not Pi) of the bus. One for SDA and one for SCL.
-* The HA4IoT services use 100 Hz speed. This es enough for home automation. If slave devices can be configured set them to 100 Hz too.
-* Place the bus whire physically not in near distance to high power cables (a longer bus is better than crossing high power cables).
-* Only use the bus inside of the power cabinet. If you have I2C sensors in rooms find a different approach like I2C Transceiver or TCP bridge with Arduinos etc.
-* Use the interrupts whenever possible. Polling the bus can cause false detections and cause slow response time and may miss a pressed button for example
-* Use a braid cable when possibe
-* Place all I2C boards near together to keep the bus short.
-
 # Original documentation
 The original but outdated documentation with pictures etc. is here: 
 [https://www.hackster.io/cyborg-titanium-14/ck-homeautomation ](https://www.hackster.io/cyborg-titanium-14/ck-homeautomation )
